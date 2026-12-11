@@ -3,6 +3,9 @@
 // page: optional link to a Road File page in /roads/
 // lat, lng: map pin position (approximate centre of the road segment)
 window.VIDEOS = [
+  {id:"-yGgd4S0rxU", title:"The Dangerous Part of California's Highway 39 Is Still Open", place:"CA 39, Beach Blvd to Islip Saddle", state:"CA", region:"west", lat:34.20, lng:-117.87, page:"roads/highway-39-california.html"},
+  {id:"LILkT890Z3Y", title:"Studies Blamed Houston Drivers, but Texas Blamed I-45 Itself", place:"I-45, Houston", state:"TX", region:"southeast", lat:29.79, lng:-95.37, page:"roads/i-45-houston.html"},
+  {id:"79e66F_GUYw", title:"Arizona Drops the Speed Limit to 35 When a Dust Storm Hits I-10", place:"I-10, Eloy to Picacho Peak", state:"AZ", region:"west", lat:32.70, lng:-111.50, page:"roads/i-10-arizona-dust-corridor.html"},
   {id:"ViBX4EPfhgA", title:"Why Nobody Reported the Crack in Memphis' I-40 Bridge for 5 Years", place:"I-40, Hernando de Soto Bridge", state:"TN · AR", region:"southeast", lat:35.15, lng:-90.07, page:"roads/i-40-memphis-bridge.html"},
   {id:"ehg_QeoXj5g", title:"Vail Fines Truckers $2,650 for Blocking I-70 Without Chains", place:"I-70, Vail Pass", state:"CO", region:"mountain", lat:39.53, lng:-106.22, page:"roads/i-70-vail-pass.html"},
   {id:"0DOX4eI0Tg8", title:"This California Interstate Tells You to Turn Off Your AC", place:"I-8, Mountain Springs Grade", state:"CA", region:"west", lat:32.67, lng:-116.10, page:"roads/i-8-mountain-springs-grade.html"},
