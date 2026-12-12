@@ -3,6 +3,7 @@
 // page: optional link to a Road File page in /roads/
 // lat, lng: map pin position (approximate centre of the road segment)
 window.VIDEOS = [
+  {id:"jOzLsBSUPd0", title:"Boston Bans Trucks From Storrow Drive, and They Still Get Stuck", place:"Storrow Drive, Boston", state:"MA", region:"northeast", lat:42.355, lng:-71.08, page:"roads/storrow-drive-boston.html"},
   {id:"-yGgd4S0rxU", title:"The Dangerous Part of California's Highway 39 Is Still Open", place:"CA 39, Beach Blvd to Islip Saddle", state:"CA", region:"west", lat:34.20, lng:-117.87, page:"roads/highway-39-california.html"},
   {id:"LILkT890Z3Y", title:"Studies Blamed Houston Drivers, but Texas Blamed I-45 Itself", place:"I-45, Houston", state:"TX", region:"southeast", lat:29.79, lng:-95.37, page:"roads/i-45-houston.html"},
   {id:"79e66F_GUYw", title:"Arizona Drops the Speed Limit to 35 When a Dust Storm Hits I-10", place:"I-10, Eloy to Picacho Peak", state:"AZ", region:"west", lat:32.70, lng:-111.50, page:"roads/i-10-arizona-dust-corridor.html"},
