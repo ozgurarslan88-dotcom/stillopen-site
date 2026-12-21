@@ -3,6 +3,8 @@
 // page: optional link to a Road File page in /roads/
 // lat, lng: map pin position (approximate centre of the road segment)
 window.VIDEOS = [
+  {id:"gBCMqYXeIK8", title:"How Will Virginia Reopen I-64 After Afton Mountain's Cliff Fell?", place:"I-64, Afton Mountain", state:"VA", region:"southeast", lat:38.03, lng:-78.86, page:"roads/i-64-afton-mountain.html"},
+  {id:"Wf6U2hv3WfY", title:"How Will Nevada Reopen I-80's Burned Carlin Tunnel?", place:"I-80, Carlin Tunnels", state:"NV", region:"west", lat:40.72, lng:-116.01, page:"roads/i-80-carlin-tunnel.html"},
   {id:"_FripzSj7VQ", title:"Florida Built $2.3 Billion Lanes on I-4. Big Trucks Can't Use Them", place:"I-4, Orlando", state:"FL", region:"southeast", lat:28.54, lng:-81.38, page:"roads/i-4-express-orlando.html"},
   {id:"jOzLsBSUPd0", title:"Boston Bans Trucks From Storrow Drive, and They Still Get Stuck", place:"Storrow Drive, Boston", state:"MA", region:"northeast", lat:42.355, lng:-71.08, page:"roads/storrow-drive-boston.html"},
   {id:"-yGgd4S0rxU", title:"The Dangerous Part of California's Highway 39 Is Still Open", place:"CA 39, Beach Blvd to Islip Saddle", state:"CA", region:"west", lat:34.20, lng:-117.87, page:"roads/highway-39-california.html"},

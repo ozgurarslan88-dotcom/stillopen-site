@@ -71,7 +71,6 @@ def page(r):
         "name": r["title"], "description": " ".join(r["summary"]),
         "thumbnailUrl": [f"https://i.ytimg.com/vi/{r['id']}/maxresdefault.jpg"],
         "uploadDate": r["date"] + "T12:00:00+00:00", "embedUrl": f"https://www.youtube.com/embed/{r['id']}",
-        "contentUrl": f"https://www.youtube.com/watch?v={r['id']}",
         "publisher": {"@type": "Organization", "name": "Still Open", "url": SITE},
     }
     out = HEAD.format(title_short=e(r["plate"]), title=e(r["title"]), desc=e(desc), url=url, id=r["id"],
