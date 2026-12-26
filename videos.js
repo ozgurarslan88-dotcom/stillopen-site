@@ -3,6 +3,8 @@
 // page: optional link to a Road File page in /roads/
 // lat, lng: map pin position (approximate centre of the road segment)
 window.VIDEOS = [
+  {id:"uUJ5M1RR4l4", title:"The Florida Highway That Was Starving the Everglades", place:"U.S. 41, Tamiami Trail", state:"FL", region:"southeast", lat:25.76, lng:-80.75, page:"roads/tamiami-trail.html"},
+  {id:"rv-jWmgHwlI", title:"Why Arizona Is Cut Off From Its Own 29 Miles of I-15", place:"I-15, Virgin River Gorge", state:"AZ", region:"west", lat:36.95, lng:-113.78, page:"roads/i-15-virgin-river-gorge.html"},
   {id:"gBCMqYXeIK8", title:"How Will Virginia Reopen I-64 After Afton Mountain's Cliff Fell?", place:"I-64, Afton Mountain", state:"VA", region:"southeast", lat:38.03, lng:-78.86, page:"roads/i-64-afton-mountain.html"},
   {id:"Wf6U2hv3WfY", title:"How Will Nevada Reopen I-80's Burned Carlin Tunnel?", place:"I-80, Carlin Tunnels", state:"NV", region:"west", lat:40.72, lng:-116.01, page:"roads/i-80-carlin-tunnel.html"},
   {id:"_FripzSj7VQ", title:"Florida Built $2.3 Billion Lanes on I-4. Big Trucks Can't Use Them", place:"I-4, Orlando", state:"FL", region:"southeast", lat:28.54, lng:-81.38, page:"roads/i-4-express-orlando.html"},
