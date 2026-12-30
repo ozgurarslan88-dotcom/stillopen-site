@@ -3,6 +3,7 @@
 // page: optional link to a Road File page in /roads/
 // lat, lng: map pin position (approximate centre of the road segment)
 window.VIDEOS = [
+  {id:"F_RrX6urILU", title:"Why Pennsylvania Still Can't Get the Stoplights Off Interstate 70", place:"I-70, Breezewood", state:"PA", region:"northeast", lat:40.00, lng:-78.24, page:"roads/i-70-breezewood.html"},
   {id:"uUJ5M1RR4l4", title:"The Florida Highway That Was Starving the Everglades", place:"U.S. 41, Tamiami Trail", state:"FL", region:"southeast", lat:25.76, lng:-80.75, page:"roads/tamiami-trail.html"},
   {id:"rv-jWmgHwlI", title:"Why Arizona Is Cut Off From Its Own 29 Miles of I-15", place:"I-15, Virgin River Gorge", state:"AZ", region:"west", lat:36.95, lng:-113.78, page:"roads/i-15-virgin-river-gorge.html"},
   {id:"gBCMqYXeIK8", title:"How Will Virginia Reopen I-64 After Afton Mountain's Cliff Fell?", place:"I-64, Afton Mountain", state:"VA", region:"southeast", lat:38.03, lng:-78.86, page:"roads/i-64-afton-mountain.html"},
