@@ -3,6 +3,7 @@
 // page: optional link to a Road File page in /roads/
 // lat, lng: map pin position (approximate centre of the road segment)
 window.VIDEOS = [
+  {id:"bVgqJk_k_JE", title:"The Louisiana Bridge Nobody Wanted to Dig Under", place:"I-10, Calcasieu River Bridge", state:"LA", region:"southeast", lat:30.24, lng:-93.25, page:"roads/calcasieu-river-bridge.html"},
   {id:"F_RrX6urILU", title:"Why Pennsylvania Still Can't Get the Stoplights Off Interstate 70", place:"I-70, Breezewood", state:"PA", region:"northeast", lat:40.00, lng:-78.24, page:"roads/i-70-breezewood.html"},
   {id:"uUJ5M1RR4l4", title:"The Florida Highway That Was Starving the Everglades", place:"U.S. 41, Tamiami Trail", state:"FL", region:"southeast", lat:25.76, lng:-80.75, page:"roads/tamiami-trail.html"},
   {id:"rv-jWmgHwlI", title:"Why Arizona Is Cut Off From Its Own 29 Miles of I-15", place:"I-15, Virgin River Gorge", state:"AZ", region:"west", lat:36.95, lng:-113.78, page:"roads/i-15-virgin-river-gorge.html"},
